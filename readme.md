@@ -1,75 +1,80 @@
+# Hi, I'm Roshan Ghimire
 
-<a href="#"><img width="100%" height="auto" src="https://i.imgur.com/iXuL1HG.png" height="175px"/></a>
+Software Engineer focused on building full-stack web applications using modern frontend, backend, and database technologies.
 
-<h1 align="center">Hi <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">, I'm Roshan</h1>
-<h3 align="center">Software Engineer</h3>
+I enjoy designing reliable applications, building REST APIs, working with databases, and deploying production-ready systems to the cloud.
 
+## About Me
 
-## 🙋‍♂️ About Me
+* Software Engineer with 2+ years of experience in software development and technical problem solving
+* Experienced in building full-stack applications with React, Python, and backend frameworks
+* Interested in scalable application architecture, clean code, and cloud deployment
+* Continuously exploring modern software engineering practices and technologies
 
-- 🔭 I’m currently studying Msc in Computational Science in Laurentian University,Sudbury,Canada.
+## Tech Stack
 
-- 👨‍💻 All of my projects are available at **[My Repositories](https://github.com/roshan13ghimire?tab=repositories)**
+### Frontend
 
-- 📫 How to reach me **roshan13ghimire@gmail.com**
+* React.js
+* JavaScript
+* HTML5
+* CSS3
+* Tailwind CSS
+* React Router
+* Axios
 
+### Backend
 
-## 🚀 Languages and Tools:
+* Python
+* Flask
+* Django
+* Django REST Framework
+* REST API Development
 
-<p align="left"> 
-    <a href="https://www.java.com" target="_blank"> <img src="https://img.icons8.com/color/48/000000/java-coffee-cup-logo.png"/> </a>
-    <a href="https://reactjs.org/" target="_blank"> <img src="https://img.icons8.com/color/48/000000/react-native.png"/> </a>
-    <a href="https://spring.io/projects/spring-boot" target="_blank"> <img src="https://img.icons8.com/color/48/000000/spring-logo.png"/> </a> 
-    <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://img.icons8.com/color/48/000000/javascript.png"/> </a> 
-    <a href="https://www.w3.org/html/" target="_blank"> <img src="https://img.icons8.com/color/48/000000/html-5.png"/> </a> 
-    <a href="https://www.w3schools.com/css/" target="_blank"> <img src="https://img.icons8.com/color/48/000000/css3.png"/> </a> 
-    <a href="https://getbootstrap.com" target="_blank"> <img src="https://img.icons8.com/color/48/000000/bootstrap.png"/> </a> 
-    <a href="https://www.python.org" target="_blank"> <img src="https://img.icons8.com/color/48/000000/python.png"/> </a> 
-    <a style="padding-right:8px;" href="https://nodejs.org" target="_blank"> <img src="https://img.icons8.com/color/48/000000/nodejs.png"/> </a> 
-    <a style="padding-right:8px;" href="https://www.mysql.com/" target="_blank"> <img src="https://img.icons8.com/fluent/50/000000/mysql-logo.png"/> </a>
-    <a href="https://www.mongodb.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="48" height="48"/> </a> 
-    <a href="https://firebase.google.com/" target="_blank"> <img src="https://img.icons8.com/color/48/000000/firebase.png"/> </a> 
-    <a href="https://postman.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="45" height="45"/> </a>   
-    <a href="https://git-scm.com/" target="_blank"> <img src="https://img.icons8.com/color/48/000000/git.png"/> </a> 
-    <a href="https://www.jenkins.io" target="_blank"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="48" height="48"/> </a> 
-    <a href="https://redux.js.org" target="_blank"> <img src="https://img.icons8.com/color/48/000000/redux.png"/> </a>
-    <a href="https://expressjs.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a>
-</p>
+### Database
 
-<!-- [![React Badge](https://img.shields.io/badge/-React-61DBFB?style=for-the-badge&labelColor=black&logo=react&logoColor=61DBFB)](#)  [![Javascript Badge](https://img.shields.io/badge/-Javascript-F0DB4F?style=for-the-badge&labelColor=black&logo=javascript&logoColor=F0DB4F)](#) [![Typescript Badge](https://img.shields.io/badge/-Typescript-007acc?style=for-the-badge&labelColor=black&logo=typescript&logoColor=007acc)](#) [![Nodejs Badge](https://img.shields.io/badge/-Nodejs-3C873A?style=for-the-badge&labelColor=black&logo=node.js&logoColor=3C873A)](#) [![GraphQL Badge](https://img.shields.io/badge/-GraphQl-e535ab?style=for-the-badge&labelColor=black&logo=node.js&logoColor=e535ab)](#) -->
-<br/>
+* PostgreSQL
+* MySQL
+* Supabase
 
-<p align="center">
-    <a href="https://github.com/roshan13ghimire/github-readme-streak-stats">
-        <img title="🔥 Get streak stats for your profile at git.io/streak-stats" alt="Roshan's streak" src="https://github-readme-streak-stats.herokuapp.com/?user=roshan13ghimire&theme=black-ice&hide_border=true&stroke=0000&background=060A0CD0"/>
-    </a>
-</p>
+### Tools & Platforms
 
-## 📊 My Github Stats
+* Git & GitHub
+* Docker
+* Vercel
+* Render
+* Linux
+* VS Code
 
-  <br/>
-    <a href="https://github.com/roshan13ghimire/github-readme-stats"><img alt="Roshan's Github Stats" src="https://github-readme-stats.vercel.app/api?username=roshan13ghimire&show_icons=true&count_private=true&theme=react&hide_border=true&bg_color=0D1117" /></a>
-  <a href="https://github.com/roshan13ghimire/github-readme-stats"><img alt="Roshan's Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=roshan13ghimire&langs_count=8&count_private=true&layout=compact&theme=react&hide_border=true&bg_color=0D1117" /></a>
-  <br/>
-<br/>
-<br/>
+## Featured Projects
 
-<a href="https://github.com/roshan13ghimire/github-readme-activity-graph"><img alt="Roshan's Activity Graph" src="https://activity-graph.herokuapp.com/graph?username=roshan13ghimire&bg_color=0D1117&color=5BCDEC&line=5BCDEC&point=FFFFFF&hide_border=true" /></a>
+### URL Shortener with Authentication
 
-<br/>
-<br/>
+A full-stack URL shortening platform with user authentication, URL management, click tracking, and cloud deployment.
 
-## Connect with me:
-<p align="left">
+**Tech:** React, Flask, PostgreSQL, Supabase, Vercel, Render
 
-<a href = "https://www.linkedin.com/in/roshan-ghimire-b22b971a0/"><img src="https://img.icons8.com/fluent/48/000000/linkedin.png"/></a>
-<a href = "https://www.instagram.com/roshan13ghimire/"><img src="https://img.icons8.com/fluent/48/000000/instagram-new.png"/></a>
-<a href = "https://www.facebook.com/roshan13ghimire/"><img src="https://img.icons8.com/color/48/000000/facebook.png"/></a>
+Repository:
+https://github.com/roshan13ghimire/URLShortener_with_Authentication_System
 
-</p>
+Live Demo:
+https://url-shortener-with-authentication-s.vercel.app/
 
-## ❤ Views and Followers
-<a href="https://github.com/Meghna-DAS/github-profile-views-counter">
-    <img src="https://komarev.com/ghpvc/?username=roshan13ghimire">
-</a>
-<a href="https://github.com/roshan13ghimire?tab=followers"><img src="https://img.shields.io/github/followers/roshan13ghimire?label=Followers&style=social" alt="GitHub Badge"></a>
+### Employee Onboarding Portal
+
+An enterprise-style onboarding system designed to manage employee onboarding workflows, documents, user roles, and progress tracking.
+
+**Tech:** React, Django REST Framework, PostgreSQL, JWT Authentication, Supabase
+
+## GitHub Stats
+
+![Roshan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=roshan13ghimire\&show_icons=true\&theme=default)
+
+## Connect With Me
+
+* LinkedIn: Add your LinkedIn profile URL
+* Email: Add your professional email
+
+---
+
+Building software that solves real problems through thoughtful design, clean architecture, and modern technologies.
