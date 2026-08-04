@@ -1,6 +1,6 @@
-# Hi, I'm Roshan Ghimire 👋
+# Hi, I'm Roshan Ghimire
 
-## Software Engineer | Full-Stack Developer
+## Software Engineer | Full-Stack Developer | AI Engineer
 
 I build full-stack web applications with modern technologies, focusing on clean architecture, scalable solutions, and real-world problem solving.
 
