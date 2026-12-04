@@ -21,7 +21,6 @@ A full-stack application for managing onboarding workflows across HR, Admin, and
 - Backend API tests, GitHub Actions CI, and Docker-based development
 Tech: React · Django REST Framework · PostgreSQL · JWT · Pytest · Docker
 
-Live demo · Source code
 2. Ghimire Retail POS
 A point-of-sale and inventory management application designed around the needs of a retail shop in Nepal, with the goal of using it in day-to-day store operations.
 - Product management, stock receiving, adjustments, and inventory movement history
@@ -29,7 +28,6 @@ A point-of-sale and inventory management application designed around the needs o
 - Transaction-aware stock updates and authenticated access
 Tech: React · Django REST Framework · PostgreSQL · Docker
 
-Source code
 3. LinkShort — URL Shortener
 A full-stack application for creating, organizing, and tracking shortened links.
 - Account registration and login with password hashing
@@ -37,7 +35,6 @@ A full-stack application for creating, organizing, and tracking shortened links.
 - Unique short URLs, redirects, and click tracking
 Tech: React · Flask · MySQL · bcrypt
 
-Live demo · Source code
 Technologies I work with
 <p>
   <img src="https://skillicons.dev/icons?i=python,django,flask,react,js,tailwind,postgres,mysql,docker,git,github&perline=11" alt="Python, Django, Flask, React, JavaScript, Tailwind CSS, PostgreSQL, MySQL, Docker, Git and GitHub" />
